@@ -1,0 +1,4 @@
+/build-fuzz/
+/build-test/
+/out/
+/build-deps/

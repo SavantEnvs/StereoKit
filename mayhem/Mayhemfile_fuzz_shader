@@ -1,0 +1,9 @@
+project: savantenvs/StereoKit
+target: fuzz_shader
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_shader/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_shader
+    libfuzzer: true
+    timeout: 10

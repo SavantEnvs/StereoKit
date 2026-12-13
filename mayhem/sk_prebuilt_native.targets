@@ -1,0 +1,7 @@
+<!-- Imported by mayhem/build.sh (CustomAfterMicrosoftCommonTargets), after StereoKit/BuildStereoKitSDK.targets:
+     replaces its SKPreBuildEvent, which runs a cmake preset configure (a reconfigure without the offline
+     dependency overrides), with a no-op. build.sh has already built libStereoKitC.so into
+     bin/distribute/bin/Linux/x64/Release/, where SKSDKCheckBuildFiles and the runtimes/ copy look for it. -->
+<Project>
+	<Target Name="SKPreBuildEvent" />
+</Project>

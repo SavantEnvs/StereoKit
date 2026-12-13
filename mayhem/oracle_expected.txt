@@ -1,0 +1,10 @@
+cube.obj subsets=1 verts=24 inds=36 anims=0 dim=2.000,2.000,2.000
+suzanne.obj subsets=1 verts=507 inds=2904 anims=0 dim=0.273,0.197,0.170
+suzanne_bin.stl subsets=1 verts=2904 inds=2904 anims=0 dim=0.273,0.197,0.170
+suzanne_ascii.stl subsets=1 verts=2904 inds=2904 anims=0 dim=0.273,0.197,0.170
+Radio.glb subsets=1 verts=237 inds=522 anims=0 dim=0.400,0.357,0.100
+Cosmonaut.glb subsets=1 verts=727 inds=1800 anims=2 dim=0.733,0.536,1.854
+test.png loaded=1 w=256 h=256
+metal_plate_diff.jpg loaded=1 w=256 h=256
+old_depot.hdr loaded=1 w=128 h=64
+BlipNoise.wav loaded=1 total=8031

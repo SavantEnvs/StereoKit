@@ -1,0 +1,9 @@
+project: savantenvs/StereoKit
+target: fuzz_model_gltf
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_model_gltf/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_model_gltf
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,10 @@
+project: savantenvs/StereoKit
+target: fuzz_tex_basis
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_tex_basis/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_tex_basis
+    libfuzzer: true
+    timeout: 10
+    dictionary: /mayhem/mayhem/fuzz_tex_basis/fuzz_tex_basis.dict
